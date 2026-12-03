@@ -1,0 +1,7 @@
+PMOC Android 0.1 — PILOTO, não destinado à produção.
+Extraia o ZIP. Envie os arquivos da raiz ao repositório GitHub privado.
+Crie .github/workflows/android.yml no GitHub e cole o conteúdo do arquivo correspondente se a pasta oculta não for enviada.
+Actions > Compilar APK Android > Run workflow > Run workflow. Ao finalizar, baixe o artefato PMOC-Android-APK, extraia e instale o APK no tablet.
+Compilação Android não validada. Pode exigir ajustes nas dependências (especialmente ReportLab).
+Implementados: formulários genéricos, esquema SQLite original, programação automática, relatórios simplificados, avisos manuais, backup e restauração. Arquivos ficam na pasta privada do aplicativo; importação/exportação pelo seletor Android SAF ainda não implementada. Não use dados reais antes dos testes.
+Pendentes: licenciamento, recuperação profunda .recover, relatório técnico completo com ART anexada e proteção PDF, integração de importação Excel na interface, alertas automáticos, compartilhamento de arquivos, testes no tablet. Não substitui V1.82 Windows.
